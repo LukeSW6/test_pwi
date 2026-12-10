@@ -1,4 +1,4 @@
 # test_pwi
 
 ## fakty o kangurach
-kangury potrafią się cofać 
+kangury nie potrafią się cofać 
